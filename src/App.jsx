@@ -5,6 +5,7 @@ import CompaniesIndex from "./Companies/index.jsx";
 import ProjectsIndex from "./Projects/index.jsx";
 import ServicesIndex from "./Services/index.jsx";
 import ContactUs from "./Contact-us/index.jsx";
+import LegacyIndex from "./Legacy/index.jsx";
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Route path="/companies" element={<CompaniesIndex />} />
         <Route path="/projects" element={<ProjectsIndex />} />
         <Route path="/services" element={<ServicesIndex />} />
+        <Route path="/legacy" element={<LegacyIndex />} /> 
       </Routes>
     </>
   );

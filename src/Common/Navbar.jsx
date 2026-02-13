@@ -45,6 +45,7 @@ export default function Navbar() {
           <li><Link className="hover:text-blue-600" to="/companies">Companies</Link></li>
           <li><Link className="hover:text-blue-600" to="/projects">Projects</Link></li>
           <li><Link className="hover:text-blue-600" to="/services">Services</Link></li>
+          <li><Link className="hover:text-blue-600" to="/legacy">Legacy</Link></li>
           <li><Link className="hover:text-blue-600" to="/contact">Contact</Link></li>
         </ul>
 
@@ -71,6 +72,7 @@ export default function Navbar() {
           <li><Link to="/companies" onClick={toggleMenu}>Companies</Link></li>
           <li><Link to="/projects" onClick={toggleMenu}>Projects</Link></li>
           <li><Link to="/services" onClick={toggleMenu}>Services</Link></li>
+          <li><Link to="/legacy" onClick={toggleMenu}>Legacy</Link></li>
           <li><Link to="/contact" onClick={toggleMenu}>Contact</Link></li>
         </ul>
 
